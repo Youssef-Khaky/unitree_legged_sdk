@@ -16,5 +16,5 @@ unitree_ros_node:
     odom_frame_id: "odom"
     odom_child_frame_id: "base_link"
     # Flags
-    use_obstacle_avoidance: false
+    use_obstacle_avoidance: true
     low_batt_shutdown_threshold: 20 # battery range is [0-100]%
